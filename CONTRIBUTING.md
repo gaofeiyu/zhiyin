@@ -1,13 +1,13 @@
-# Contributing to Zhiyin
+# Contributing to Cocreation Framework
 
-感谢你有兴趣参与 **Zhiyin (知音)** 的共建！
-为了保持框架的"高信噪比"，我们在代码贡献之外，更看重**意图的清晰度**。
+感谢你有兴趣参与共创思考框架的共建！
+为了保持框架的“高信噪比”，我们在代码贡献之外，更看重**意图的清晰度**。
 
 请遵循以下简单的贡献协议。
 
 ## 1. 核心原则 (Core Principles)
 *   **Intent First**: 在提交 PR 之前，请先清楚地描述你的 **L1 Intent** (为什么要做这个改变？)。
-*   **Log Everything**: 你的每一次提交，都应该是一次"显化"。
+*   **Log Everything**: 你的每一次提交，都应该有清晰的决策记录。
 
 ## 2. 提交规范 (Submission Process)
 
@@ -25,7 +25,7 @@
 *   如果是新的工具模版，请放入 `templates/`。
 
 ## 4. 行为准则
-我们希望构建一个像"伯牙子期"一样互相理解、互相成就的社区。请保持友善和专业。
+请保持友善和专业，构建一个互相理解、互相成就的协作社区。
 
 ---
 > *Human Intent leads AI Thinking.*

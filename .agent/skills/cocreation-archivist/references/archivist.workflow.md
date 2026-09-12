@@ -1,12 +1,12 @@
 ---
 name: archivist.workflow
-description: 归档工作流
-output_folder: .agent/skills/zhiyin-archivist
+description: 共创归档工作流
+output_folder: .agent/skills/cocreation-archivist
 ---
 
 # Archivist Workflow
 
-**Goal**: Structure Chaos (整理混乱).
+**Goal**: Structure Chaos (整理混乱)。
 
 ## 流程 (Process)
 
@@ -16,7 +16,7 @@ output_folder: .agent/skills/zhiyin-archivist
 
 ### Phase 2: Classify (分类 & 起草)
 - **Step**: `step-02-classify.md`
-- **Action**: 
+- **Action**:
     - 将 L2 内容起草为 `2_analysis/xxx.md`。
     - 将 L3 内容整理为标准。
     - 准备 Log 条目。
